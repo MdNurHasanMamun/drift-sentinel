@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drift-sentinel"
+version = "0.1.0"
+description = "Input drift, prediction drift, and performance checks for deployed predictive models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Md Nur Hasan Mamun"}]
+keywords = ["model-monitoring", "data-drift", "mlops", "predictive-maintenance", "nist-ai-rmf"]
+dependencies = ["pandas>=2.0", "numpy>=1.24"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Manufacturing",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.urls]
+Repository = "https://github.com/MdNurHasanMamun/drift-sentinel"
+
+[project.scripts]
+drift-sentinel = "drift_sentinel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
